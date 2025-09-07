@@ -1,0 +1,27 @@
+# REFERENCIAS E INSPIRACIÓN
+
+- https://github.com/Afrikmart/-1-web-proyecto-final-Africa-
+- https://github.com/afsanchez04/1-web-d-proyecto-final
+- https://github.com/vitejs/awesome-vite
+- https://github.com/sergiecode/carrito-compras-react
+- https://github.com/lukabuts/shopping-cart
+- https://github.com/Criswa7/react-ecommerce
+- https://github.com/juancumbeq/platzi-react-with-vite-tailwind
+- https://github.com/BableshAAzad/ecommerce_shopping_app_ui
+- https://github.com/JatinDhamija816
+- https://github.com/Kijimai/ecommerce-vite-react
+- https://github.com/react-hook-form/resolvers
+- https://youtu.be/HSr7pMSjC1I?si=xzAo-9h7nTpDkhn3
+- https://gist.github.com/burakorkmez/2df88764ee2ba45672af1b98efd7737a
+- https://youtube.com/playlist?list=PL0Zuz27SZ-6PRCpm9clX0WiBEMB70FWwd&si=p0qerDMUq9P8GDqW
+- https://github.com/imran-mind/deploy-mern-app-1
+- https://github.com/noorjsdivs/supergearyt
+- https://github.com/Kuzma02/Fashion-eCommerce-Shop-in-React
+- https://github.com/Ibrahim-Osama/Ecommerce-2
+- https://github.com/AmarjeetJyotis/lec-28---ShopApp-Redux
+- https://github.com/coffezilla/react-router-protected
+- https://github.com/Akhil351/Authify
+- https://github.com/bezkoder/react-fetch-example
+- https://github.com/mhollink/miniature-inventory
+- https://github.com/roberto-aq/react-hook-form-advanced/tree/01-inicio-proyecto
+- https://github.com/FaztWeb/nextjs-shadcn-forms
